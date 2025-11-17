@@ -12,9 +12,6 @@ import java.time.LocalDateTime;
 @Table(name = "deal")
 public class Deal {
     @Id
-    @GeneratedValue(strategy = GenerationType.IDENTITY)
-    private Long id;
-
     private String dealUniqueId;
     private String fromCurrencyIsoCode;
     private String toCurrencyIsoCode;
@@ -22,9 +19,6 @@ public class Deal {
     private BigDecimal dealAmount;
 
 
-
-    public Long getId() { return id; }
-    public void setId(Long id) { this.id = id; }
     public String getDealUniqueId() {
         return dealUniqueId;
     }

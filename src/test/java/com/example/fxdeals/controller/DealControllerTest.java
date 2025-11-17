@@ -42,7 +42,6 @@ class DealControllerTest {
     @BeforeEach
     void setUp() {
         validDeal = new Deal();
-        validDeal.setId(1L);
         validDeal.setDealUniqueId("FX1000");
         validDeal.setFromCurrencyIsoCode("USD");
         validDeal.setToCurrencyIsoCode("EUR");

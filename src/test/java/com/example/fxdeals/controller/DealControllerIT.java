@@ -333,7 +333,6 @@ class DealControllerIT {
     @Test
     void testGetDeal_Found() throws Exception {
         Deal deal = new Deal();
-        deal.setId(1L);
         deal.setDealUniqueId("FX2000");
         deal.setFromCurrencyIsoCode("USD");
         deal.setToCurrencyIsoCode("EUR");

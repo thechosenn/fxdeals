@@ -19,12 +19,7 @@ class DealEntityTest {
         assertNotNull(deal);
     }
 
-    @Test
-    void testSetAndGetId() {
-        Deal deal = new Deal();
-        deal.setId(1L);
-        assertEquals(1L, deal.getId());
-    }
+
 
     @Test
     void testSetAndGetDealUniqueId() {
@@ -66,14 +61,12 @@ class DealEntityTest {
     @Test
     void testAllFieldsTogether() {
         Deal deal = new Deal();
-        deal.setId(10L);
         deal.setDealUniqueId("FX9999");
         deal.setFromCurrencyIsoCode("EUR");
         deal.setToCurrencyIsoCode("USD");
         deal.setDealAmount(new BigDecimal("5000.75"));
         deal.setDealTimestamp(LocalDateTime.of(2025, 11, 16, 15, 45, 30));
 
-        assertEquals(10L, deal.getId());
         assertEquals("FX9999", deal.getDealUniqueId());
         assertEquals("EUR", deal.getFromCurrencyIsoCode());
         assertEquals("USD", deal.getToCurrencyIsoCode());
@@ -84,7 +77,6 @@ class DealEntityTest {
     @Test
     void testNullValues() {
         Deal deal = new Deal();
-        assertNull(deal.getId());
         assertNull(deal.getDealUniqueId());
         assertNull(deal.getFromCurrencyIsoCode());
         assertNull(deal.getToCurrencyIsoCode());
@@ -95,7 +87,6 @@ class DealEntityTest {
     @Test
     void testSetNullValues() {
         Deal deal = new Deal();
-        deal.setId(1L);
         deal.setDealUniqueId("FX123");
         deal.setFromCurrencyIsoCode("USD");
         deal.setToCurrencyIsoCode("EUR");
@@ -103,14 +94,13 @@ class DealEntityTest {
         deal.setDealTimestamp(LocalDateTime.now());
 
         // Set to null
-        deal.setId(null);
         deal.setDealUniqueId(null);
         deal.setFromCurrencyIsoCode(null);
         deal.setToCurrencyIsoCode(null);
         deal.setDealAmount(null);
         deal.setDealTimestamp(null);
 
-        assertNull(deal.getId());
+
         assertNull(deal.getDealUniqueId());
         assertNull(deal.getFromCurrencyIsoCode());
         assertNull(deal.getToCurrencyIsoCode());
@@ -167,12 +157,7 @@ class DealEntityTest {
         assertEquals(new BigDecimal("-100"), deal.getDealAmount());
     }
 
-    @Test
-    void testVeryLargeId() {
-        Deal deal = new Deal();
-        deal.setId(Long.MAX_VALUE);
-        assertEquals(Long.MAX_VALUE, deal.getId());
-    }
+
 
     @Test
     void testTimestampEdgeCases() {
