@@ -1,4 +1,4 @@
-# FX Deals Management System – SDET Assessment
+# FX Deals Management System
 
 ## Overview
 This project implements a **data ingestion system** for FX deals as part of a data warehouse for Bloomberg. It accepts FX deal details via REST API, validates input, persists them into a database, and ensures deduplication at row-level.
